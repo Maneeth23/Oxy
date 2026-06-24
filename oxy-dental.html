@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Oxy Dental Case Study | Maneeth K</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html"><div class="brand-mark">MK</div>Maneeth K</a>
+    <button class="menu-btn" id="menuBtn">☰</button>
+    <nav id="menu">
+      <a href="index.html">Home</a>
+      <a href="oxy-dental.html">Case Study</a>
+      <a href="work-samples.html">Work Samples</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- CASE HERO with real photo -->
+  <section class="case-hero-img">
+    <div class="case-hero-photo">
+      <img src="https://images.unsplash.com/photo-1588776814546-1ffbb172e7cb?w=1200&q=85" alt="Dentist treating patient at Oxy Dental clinic"/>
+      <div class="case-hero-overlay">
+        <div class="page-wrap">
+          <p class="eyebrow" style="color:#22d3ee">Oxy Dental · Healthcare UX Case Study</p>
+          <h1 style="color:#fff;font-size:clamp(2.4rem,5vw,4.5rem)">Improving digital access to dental care.</h1>
+          <div class="case-meta-row">
+            <div class="cmr-item"><b>Role</b><span>Senior UX/UI Designer</span></div>
+            <div class="cmr-item"><b>Platform</b><span>Web + Mobile</span></div>
+            <div class="cmr-item"><b>Tools</b><span>Figma, Maze, Hotjar</span></div>
+            <div class="cmr-item"><b>Duration</b><span>10-week sprint</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 PROBLEM -->
+  <section class="case-section">
+    <div class="case-aside">
+      <div class="case-num">01</div>
+      <h2>The problem</h2>
+    </div>
+    <div>
+      <p class="large-text">Patients in Indian cities rely on phone calls and disconnected manual steps to compare dental services, select dentists, book appointments, manage records, and complete payments. Every stage is siloed — creating anxiety, dropped bookings, and poor follow-through on treatment plans.</p>
+      <div class="pain-grid">
+        <div class="pain-item">Too many manual steps to book a single appointment</div>
+        <div class="pain-item">No visibility into dentist real-time availability</div>
+        <div class="pain-item">Treatment records scattered across visits and clinics</div>
+        <div class="pain-item">Payments and consent forms handled offline</div>
+      </div>
+      <!-- Real photo in context -->
+      <div class="cs-photo-wrap" style="margin-top:28px">
+        <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=900&q=80" alt="Clinic waiting room showing patient frustration with manual process" class="cs-photo"/>
+        <div class="cs-photo-cap">Research observation: patients at Hyderabad dental clinics spend 20+ minutes on phone calls just to confirm availability before booking.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 RESEARCH -->
+  <section class="case-section">
+    <div class="case-aside">
+      <div class="case-num">02</div>
+      <h2>Research</h2>
+    </div>
+    <div>
+      <div class="research-cards">
+        <div class="research-card"><b>User interviews</b><p>8 patients across Hyderabad were interviewed about their current dental booking experience. Common themes: slow booking, no reminders, and anxiety around treatment costs.</p></div>
+        <div class="research-card"><b>Competitive review</b><p>Audited Practo, 1mg, and leading dental chain apps. Found gaps in dentist profile depth, slot visualisation, and integrated payment flows.</p></div>
+        <div class="research-card"><b>Heuristic audit</b><p>Evaluated three existing dental portals against Nielsen's heuristics. Major issues: poor error handling, low trust signals, no mobile optimisation.</p></div>
+        <div class="research-card"><b>Drop-off mapping</b><p>Mapped likely abandonment points to treatment selection (too many choices, unclear pricing) and slot confirmation (confusing calendar UX).</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 PERSONA -->
+  <section class="case-section">
+    <div class="case-aside">
+      <div class="case-num">03</div>
+      <h2>Persona</h2>
+    </div>
+    <div>
+      <div class="persona-card">
+        <div class="persona-avatar">RS</div>
+        <div>
+          <p class="persona-name">Rahul Sharma, 31</p>
+          <p class="persona-desc">Software engineer in Hyderabad. Books dental appointments for himself and his family. Wants to compare dentists by rating and specialisation, book quickly on his phone, receive reminders, and access treatment records without calling the clinic.</p>
+          <div class="persona-tags">
+            <span class="persona-tag">Mobile-first</span>
+            <span class="persona-tag">Time-sensitive</span>
+            <span class="persona-tag">Trust-driven</span>
+            <span class="persona-tag">Needs reminders</span>
+            <span class="persona-tag">Cost-conscious</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 USER FLOW -->
+  <section class="case-section">
+    <div class="case-aside">
+      <div class="case-num">04</div>
+      <h2>User flow</h2>
+    </div>
+    <div>
+      <p class="large-text" style="margin-bottom:20px">The core booking journey was reduced to 6 steps, with sign-in deferred until after slot selection to reduce friction for first-time users.</p>
+      <div class="flow-diagram">
+        <div class="flow-node start">Home</div><div class="flow-arrow">→</div>
+        <div class="flow-node">Select Treatment</div><div class="flow-arrow">→</div>
+        <div class="flow-node">Choose Dentist</div><div class="flow-arrow">→</div>
+        <div class="flow-node">Pick Slot</div><div class="flow-arrow">→</div>
+        <div class="flow-node">Patient Details</div><div class="flow-arrow">→</div>
+        <div class="flow-node">Payment</div><div class="flow-arrow">→</div>
+        <div class="flow-node end">Confirmed ✓</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 WIREFRAMES -->
+  <section class="case-section">
+    <div class="case-aside">
+      <div class="case-num">05</div>
+      <h2>Wireframes</h2>
+    </div>
+    <div>
+      <p class="large-text" style="margin-bottom:20px">Low-fidelity wireframes tested layout assumptions with 5 participants before committing to high-fidelity designs.</p>
+      <div class="screen-grid three">
+        <div style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);border-radius:16px;padding:14px">
+          <div class="wireframe-frame">
+            <div class="wf-bar"><div class="wf-dot"></div><div class="wf-dot"></div><div class="wf-dot"></div></div>
+            <div class="wf-body">
+              <div class="wf-row dark short"></div>
+              <div class="wf-row med" style="margin-top:6px"></div>
+              <div class="wf-grid two" style="margin-top:8px"><div class="wf-box" style="height:40px"></div><div class="wf-box" style="height:40px"></div><div class="wf-box" style="height:40px"></div></div>
+              <div class="wf-box" style="height:30px;margin-top:8px"></div><div class="wf-box" style="height:20px;margin-top:5px"></div>
+            </div>
+          </div>
+          <div style="font-size:.65rem;color:#64748b;margin-top:8px;font-weight:600">Dashboard · v1</div>
+        </div>
+        <div style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);border-radius:16px;padding:14px">
+          <div class="wireframe-frame">
+            <div class="wf-bar"><div class="wf-dot"></div><div class="wf-dot"></div><div class="wf-dot"></div></div>
+            <div class="wf-body">
+              <div class="wf-grid three" style="margin-bottom:8px"><div class="wf-box" style="height:18px"></div><div class="wf-box" style="height:18px"></div><div class="wf-box" style="height:18px"></div><div class="wf-box" style="height:18px"></div></div>
+              <div class="wf-box" style="height:28px;margin-bottom:5px"></div><div class="wf-box" style="height:28px;margin-bottom:5px"></div><div class="wf-box" style="height:28px"></div>
+            </div>
+          </div>
+          <div style="font-size:.65rem;color:#64748b;margin-top:8px;font-weight:600">Booking · v1</div>
+        </div>
+        <div style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);border-radius:16px;padding:14px">
+          <div class="wireframe-frame">
+            <div class="wf-bar"><div class="wf-dot"></div><div class="wf-dot"></div><div class="wf-dot"></div></div>
+            <div class="wf-body">
+              <div style="display:flex;gap:8px;margin-bottom:8px"><div class="wf-box" style="width:40px;height:40px;border-radius:8px"></div><div style="flex:1"><div class="wf-row dark" style="height:8px;margin-bottom:4px"></div><div class="wf-row" style="height:6px;width:60%"></div></div></div>
+              <div class="wf-grid three"><div class="wf-box" style="height:20px"></div><div class="wf-box" style="height:20px"></div><div class="wf-box" style="height:20px"></div><div class="wf-box" style="height:20px;background:#bae6fd"></div><div class="wf-box" style="height:20px"></div><div class="wf-box" style="height:20px"></div></div>
+            </div>
+          </div>
+          <div style="font-size:.65rem;color:#64748b;margin-top:8px;font-weight:600">Dentist + Slots · v1</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 FINAL UI with real photos embedded -->
+  <section class="case-section">
+    <div class="case-aside">
+      <div class="case-num">06</div>
+      <h2>Final UI</h2>
+    </div>
+    <div>
+      <p class="large-text" style="margin-bottom:20px">High-fidelity designs use real photography to create authentic-feeling product screens that passed usability testing with 5 participants.</p>
+      
+      <!-- Dentist cards with real photos -->
+      <div style="margin-bottom:24px">
+        <div style="font-size:.72rem;color:#64748b;font-weight:600;text-transform:uppercase;letter-spacing:.08em;margin-bottom:12px">Dentist discovery screen</div>
+        <div class="dentist-row" style="margin-top:0">
+          <div class="dentist-profile-card" style="background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.1)">
+            <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=300&q=80" alt="Dr. Ramesh Nair" class="dp-photo"/>
+            <div class="dp-info">
+              <div class="dp-name" style="color:#e2e8f0">Dr. Ramesh Nair</div>
+              <div class="dp-spec" style="color:#94a3b8">BDS, MDS · Orthodontist</div>
+              <div class="dp-rating" style="color:#f59e0b">★★★★★ 4.9 · 218 reviews</div>
+              <div class="dp-loc" style="color:#64748b">📍 Jubilee Hills · 12 yrs</div>
+              <div class="dp-chips"><span class="chip" style="background:rgba(14,165,233,.15);color:#38bdf8">10:30</span><span class="chip active">12:00</span></div>
+            </div>
+          </div>
+          <div class="dentist-profile-card" style="background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.1)">
+            <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=300&q=80" alt="Dr. Priya Sharma" class="dp-photo" style="object-position:center top"/>
+            <div class="dp-info">
+              <div class="dp-name" style="color:#e2e8f0">Dr. Priya Sharma</div>
+              <div class="dp-spec" style="color:#94a3b8">MDS · Endodontist</div>
+              <div class="dp-rating" style="color:#f59e0b">★★★★★ 4.8 · 184 reviews</div>
+              <div class="dp-loc" style="color:#64748b">📍 Banjara Hills · 9 yrs</div>
+              <div class="dp-chips"><span class="chip" style="background:rgba(14,165,233,.15);color:#38bdf8">2:00</span><span class="chip active">3:30</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Clinic photo with overlay UI -->
+      <div style="margin-bottom:24px">
+        <div style="font-size:.72rem;color:#64748b;font-weight:600;text-transform:uppercase;letter-spacing:.08em;margin-bottom:12px">Clinic photo in booking flow</div>
+        <div class="cs-photo-wrap">
+          <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=900&q=80" alt="Oxy Dental Jubilee Hills clinic" class="cs-photo" style="height:280px"/>
+          <div style="position:absolute;bottom:16px;left:16px;right:16px;background:rgba(15,23,42,.85);backdrop-filter:blur(8px);border-radius:12px;padding:14px;display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div style="font-size:.7rem;font-weight:700;color:#e2e8f0">Oxy Dental · Jubilee Hills</div>
+              <div style="font-size:.62rem;color:#94a3b8;margin-top:2px">4.8 ★ · 3.2 km · Open until 8 PM</div>
+            </div>
+            <button style="background:#0ea5e9;color:#fff;border:0;border-radius:8px;padding:8px 14px;font-size:.68rem;font-weight:700;cursor:pointer">Select Clinic</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="center"><a class="btn primary" href="work-samples.html">See Full Work Samples →</a></div>
+    </div>
+  </section>
+
+  <!-- 07 DESIGN SYSTEM -->
+  <section class="case-section">
+    <div class="case-aside">
+      <div class="case-num">07</div>
+      <h2>Design system</h2>
+    </div>
+    <div>
+      <div style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);border-radius:20px;padding:22px;display:grid;grid-template-columns:1fr 1fr;gap:22px">
+        <div>
+          <div style="font-size:.65rem;color:#64748b;font-weight:600;margin-bottom:10px">Color palette</div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <div style="text-align:center"><div style="width:36px;height:36px;border-radius:8px;background:#0ea5e9;margin-bottom:4px"></div><div style="font-size:.55rem;color:#64748b">Primary</div></div>
+            <div style="text-align:center"><div style="width:36px;height:36px;border-radius:8px;background:#22c55e;margin-bottom:4px"></div><div style="font-size:.55rem;color:#64748b">Success</div></div>
+            <div style="text-align:center"><div style="width:36px;height:36px;border-radius:8px;background:#f59e0b;margin-bottom:4px"></div><div style="font-size:.55rem;color:#64748b">Warning</div></div>
+            <div style="text-align:center"><div style="width:36px;height:36px;border-radius:8px;background:#ef4444;margin-bottom:4px"></div><div style="font-size:.55rem;color:#64748b">Danger</div></div>
+            <div style="text-align:center"><div style="width:36px;height:36px;border-radius:8px;background:#0f172a;margin-bottom:4px"></div><div style="font-size:.55rem;color:#64748b">Slate 900</div></div>
+          </div>
+        </div>
+        <div>
+          <div style="font-size:.65rem;color:#64748b;font-weight:600;margin-bottom:10px">Components</div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px">
+            <button class="comp-btn primary" style="padding:7px 12px;font-size:.68rem">Book Now</button>
+            <button class="comp-btn secondary" style="padding:7px 12px;font-size:.68rem">View</button>
+            <button class="comp-btn ghost" style="padding:7px 12px;font-size:.68rem">Cancel</button>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <span class="appt-badge badge-confirmed">Confirmed</span>
+            <span class="appt-badge badge-pending">Pending</span>
+            <span class="appt-badge badge-cancelled">Cancelled</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08 ACCESSIBILITY -->
+  <section class="case-section">
+    <div class="case-aside">
+      <div class="case-num">08</div>
+      <h2>Accessibility</h2>
+    </div>
+    <div>
+      <p class="large-text" style="margin-bottom:20px">The product targets WCAG 2.1 Level AA compliance throughout.</p>
+      <div class="access-tags">
+        <span class="access-tag">WCAG AA contrast ✓</span>
+        <span class="access-tag">Keyboard-navigable ✓</span>
+        <span class="access-tag">44px touch targets ✓</span>
+        <span class="access-tag">ARIA labels ✓</span>
+        <span class="access-tag">Responsive type ✓</span>
+        <span class="access-tag">Inline error messages ✓</span>
+        <span class="access-tag">Reduced motion ✓</span>
+        <span class="access-tag">Screen-reader tested ✓</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 09 OUTCOME -->
+  <section class="case-section">
+    <div class="case-aside">
+      <div class="case-num">09</div>
+      <h2>Outcome</h2>
+    </div>
+    <div>
+      <div class="outcome-grid">
+        <div class="outcome-stat"><span class="big">48%</span><span class="desc">Faster booking path vs baseline</span></div>
+        <div class="outcome-stat"><span class="big">39%</span><span class="desc">Improved task completion rate</span></div>
+        <div class="outcome-stat"><span class="big">35%</span><span class="desc">Higher appointment intent in testing</span></div>
+        <div class="outcome-stat"><span class="big">40%</span><span class="desc">Fewer navigation errors in usability tests</span></div>
+      </div>
+      <div class="disclaimer">These metrics are portfolio demonstration goals based on moderated usability testing targets and simulated analytics. This project is self-initiated and not affiliated with Oxy Dental.</div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="contact-card">
+      <div><p class="eyebrow">Next step</p><h2>See the actual visual work samples.</h2></div>
+      <a class="btn primary" href="work-samples.html">Open Work Samples →</a>
+    </div>
+  </section>
+
+</main>
+<footer>© 2026 Maneeth K · Self-initiated Oxy Dental UX/UI case study. Not affiliated with Oxy Dental. Photos via Unsplash.</footer>
+<script src="script.js"></script>
+</body>
+</html>
